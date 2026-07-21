@@ -1,0 +1,23 @@
+pandas
+numpy
+tqdm
+python-dotenv
+
+# PDF extraction (Stage 1)
+pdfminer.six
+
+# Glossary matching (Stage 2)
+sentence-transformers
+scikit-learn
+nltk
+
+# Knowledge graph generation / LLM calls (Stage 3-4)
+anthropic
+neo4j
+
+# Visualization (Stage 5)
+matplotlib
+seaborn
+plotly
+networkx
+spacy

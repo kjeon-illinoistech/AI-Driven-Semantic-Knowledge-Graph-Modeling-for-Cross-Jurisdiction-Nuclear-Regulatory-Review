@@ -1,0 +1,4 @@
+{
+  "EXAMPLE TERM": "This is a placeholder definition illustrating the glossary JSON shape: {\"term\": \"definition text\"}. Real glossary files map each term (string key) to its definition (string value), one entry per NRC or CNSC glossary term.",
+  "ANOTHER EXAMPLE TERM": "A second placeholder entry, showing that the file is a flat dictionary of term-to-definition pairs rather than a list of objects."
+}

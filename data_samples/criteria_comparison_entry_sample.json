@@ -1,0 +1,22 @@
+{
+  "document_title": "Comparison of Design Criteria - NRC General Design Criteria vs CNSC Criteria (SAMPLE)",
+  "comparison_table": [
+    {
+      "category": "Example Category Name",
+      "nrc_criteria": {
+        "criterion_number": "Criterion X (placeholder)",
+        "title": "Placeholder NRC criterion title",
+        "description": "Placeholder text illustrating where the actual NRC General Design Criteria language would go. Populate this by running the Stage 1 PDF-extraction notebook against your own downloaded copy of 10 CFR 50 Appendix A."
+      },
+      "cnsc_criteria": {
+        "sections": [
+          {
+            "section": "REGDOC-2.5.2, Section X.X (placeholder)",
+            "title": "Placeholder CNSC section title",
+            "description": "Placeholder text illustrating where the actual CNSC REGDOC-2.5.2 language would go."
+          }
+        ]
+      }
+    }
+  ]
+}

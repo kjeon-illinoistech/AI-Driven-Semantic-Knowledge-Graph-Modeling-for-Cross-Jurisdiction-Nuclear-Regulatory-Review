@@ -1,0 +1,10 @@
+{
+  "cnsc_term": "EXAMPLE CNSC TERM",
+  "nrc_term": "EXAMPLE NRC TERM",
+  "relationship": "IS_SIMILAR",
+  "cosine_similarity": 0.81,
+  "term_similarity": 0.64,
+  "final_score": 0.79,
+  "cnsc_definition": "Placeholder definition text illustrating field shape only.",
+  "nrc_definition": "Placeholder definition text illustrating field shape only."
+}

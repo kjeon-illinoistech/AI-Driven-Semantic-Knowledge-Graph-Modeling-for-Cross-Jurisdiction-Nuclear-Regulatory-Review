@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "analysis_date": "YYYY-MM-DD (placeholder)",
+    "total_categories": 1,
+    "total_nodes": 2,
+    "total_relationships": 1,
+    "analyzer_version": "sample"
+  },
+  "categories": [
+    {
+      "category": "Example Category Name",
+      "analysis": {
+        "nodes": [
+          {
+            "id": "USNRC_Example_Criterion",
+            "label": "Example Criterion",
+            "regulation": "USNRC",
+            "type": "criterion",
+            "properties": {
+              "title": "Placeholder title",
+              "description": "Placeholder description",
+              "criterion_number": "Criterion X",
+              "section": ""
+            }
+          },
+          {
+            "id": "CNSC_Example_Requirement",
+            "label": "Example Requirement",
+            "regulation": "CNSC",
+            "type": "requirement",
+            "properties": {
+              "title": "Placeholder title",
+              "description": "Placeholder description",
+              "criterion_number": "",
+              "section": "REGDOC-2.5.2, Section X.X"
+            }
+          }
+        ],
+        "relationships": [
+          {
+            "source": "Example Criterion",
+            "target": "Example Requirement",
+            "type": "STRICTER_THAN",
+            "confidence": 0.9,
+            "description": "Placeholder relationship description",
+            "evidence": "Placeholder evidence text",
+            "direction": "CNSC_to_NRC"
+          }
+        ]
+      }
+    }
+  ]
+}
